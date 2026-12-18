@@ -1,1 +1,1 @@
-import{r as e}from"./useClock-2YdRMiKmv2.js";var t=e(`ChevronUp`,[[`path`,{d:`m18 15-6-6-6 6`,key:`153udz`}]]);export{t};
+import{r as e}from"./useClock-2YdRMiKmv3.js";var t=e(`ChevronUp`,[[`path`,{d:`m18 15-6-6-6 6`,key:`153udz`}]]);export{t};
